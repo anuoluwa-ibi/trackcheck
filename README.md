@@ -68,3 +68,18 @@ Your CSV should contain these columns:
 ## About the project
 
 I built TrackCheck as a way to practise Python, data analysis and visualisation while working on something related to music.
+
+## Running the tests
+
+To test the data-cleaning functions, run:
+
+```bash
+py test_analysis.py
+```
+
+The tests check:
+- Data cleaning
+- Invalid play counts
+- Duplicate records
+- Missing columns
+- Empty datasets
