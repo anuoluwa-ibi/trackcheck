@@ -1,5 +1,9 @@
 # TrackCheck 🎧
 
+[View Live App]https://trackcheck-alg6cs4ffth6qbywhkuaog.streamlit.app/
+
+# TrackCheck 🎧
+
 TrackCheck is a music listening data analyser built with Python. I created it to explore how music listening data can be organised, analysed and presented visually.
 
 With TrackCheck, users can see their total plays, find their most-played songs and artists, compare music genres, and view listening trends over time.
