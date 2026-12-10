@@ -4,6 +4,10 @@ TrackCheck is a music listening data analyser built with Python. I created it to
 
 With TrackCheck, users can see their total plays, find their most-played songs and artists, compare music genres, and view listening trends over time.
 
+## Dashboard Preview
+
+![TrackCheck Dashboard](dashboard.png)
+
 ## What it can do
 
 - Show total plays and number of song records.
